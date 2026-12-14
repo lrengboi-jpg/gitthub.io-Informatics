@@ -1,0 +1,13 @@
+body {
+  background-color: lightblue;
+  fonserif;
+}
+/* The period tells CSS to look for a class attribute, not an HTML tag */
+.alert-box {
+  background-color: yellow;
+  color: red;
+  font-weight: bold;
+  border: 2px solid orange;
+}
+  
+  
